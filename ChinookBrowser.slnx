@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="ApplicationCore/ApplicationCore.csproj" />
+  <Project Path="DataPacker/DataPacker.csproj" />
+  <Project Path="Infrastructure/Infrastructure.csproj" />
+  <Project Path="Infrastructure.EF/Infrastructure.EF.csproj" />
+  <Project Path="Console/Console.csproj" />
+  <Project Path="Wasm/Wasm.csproj" />
+  <Project Path="Tests/Tests.csproj" />
+</Solution>

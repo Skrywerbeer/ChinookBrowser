@@ -1,0 +1,67 @@
+@page "/"
+
+@using Infrastructure
+@inject HttpChinookDatabase db
+
+
+<main>
+  <h1>Welcome🤗</h1>
+  @* <section> *@
+  @*   <h2>Albums in Chinook</h2> *@
+  @*   <ul> *@
+  @*     @foreach (Album album in _albums) *@
+  @*     { *@
+  @*       <details> *@
+  @*         <summary><li>@(album.Title)</li></summary> *@
+  @*         <p>@(album?.Artist.Name ?? "Empty")</p> *@
+  @*       </details> *@
+  @*     } *@
+  @*   </ul> *@
+  @* </section> *@
+  @* <section> *@
+  @*   <h2>Artists in Chinook</h2> *@
+  @*   <ul> *@
+  @*     @foreach (Artist artist in _artists) *@
+  @*     { *@
+  @*       <li>@(artist.Name)</li> *@
+  @*     } *@
+  @*   </ul> *@
+  @* </section> *@
+  <section>
+    <h2>Playlist tracks</h2>
+    @foreach (PlaylistTrack pt in db.PlaylistTracks.Values.ToList())
+    {
+      <div>
+        <p>@pt.Playlist.Name</p>
+        <p>@pt.Track.Name</p>
+      </div>
+    }
+  </section>
+</main>
+@* <p>You have <output id="memAvailable"></output> MB of data available in the Origin Private File System</p> *@
+@* <p>Currently you are using <output id="memUse"></output> MB</p> *@
+@* <script> *@
+@*   navigator.storage.estimate() *@
+@*     .then((estimate) => { *@
+@*     document.getElementById("memAvailable") *@
+@*       .textContent = (estimate.quota / (1024*1024)).toString(); *@
+@*     document.getElementById("memUse") *@
+@*       .textContent = (estimate.usage / (1024*1024)).toString(); *@
+@*   }) *@
+@*   .finally(() => { *@
+@*     throw new Error("Failed to get storage estimate."); *@
+@*   }); *@
+@* </script> *@
+
+@code {
+  private List<Album> _albums { get; set; } = new();
+  private List<Artist> _artists { get; set; } = new();
+  protected override async Task OnInitializedAsync()
+  {
+    // await db.Populate();
+    // db.ConnectRelations();
+    _albums = db.Albums.Values.ToList();
+    _artists = db.Artists.Values.ToList();
+    
+  }
+}

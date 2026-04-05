@@ -1,0 +1,36 @@
+* {
+	--primaryColor: #0592ffff;
+	--primaryFillColor: #51515158;
+}
+
+
+main {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+section {
+	div {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		border: solid 4px var(--primaryColor);
+		border-radius: 16px;
+		color: hsl(from var(--primaryColor) h s calc(1.5*l));
+		background: var(--primaryFillColor);
+		width: 60%;
+	}
+	display: grid;
+	gap: 1vw;
+@media (max-width: 1200px) {
+	grid-template-columns: repeat(1, 1fr);
+}
+@media (min-width: 1200px) {
+	grid-template-columns: repeat(5, 1fr);
+	
+	width: 80%;
+	margin-top: 4rem;
+}
+}
+ 

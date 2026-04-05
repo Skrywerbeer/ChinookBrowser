@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="360"
+   height="640"
+   viewBox="0 0 360 640"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   sodipodi:docname="design1.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="0.44138931"
+     inkscape:cx="-108.74754"
+     inkscape:cy="427.06064"
+     inkscape:window-width="1920"
+     inkscape:window-height="1008"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient1"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="0"
+         id="stop1" />
+      <stop
+         style="stop-color:#363636;stop-opacity:1;"
+         offset="1"
+         id="stop2" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1"
+       id="linearGradient2"
+       x1="0"
+       y1="640"
+       x2="360"
+       y2="0"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:url(#linearGradient2);stroke-width:0.1;fill-opacity:1"
+       id="rect1"
+       width="360"
+       height="640"
+       x="0"
+       y="0" />
+    <g
+       id="g19"
+       transform="translate(6.1656941,65.422813)">
+      <g
+         id="g11"
+         transform="translate(-1.6020039,-0.80100595)">
+        <rect
+           style="fill:#515151;fill-opacity:0.34385;stroke:#0592ff;stroke-width:4;stroke-dasharray:none;stroke-opacity:1"
+           id="rect2"
+           width="130.96371"
+           height="130.96371"
+           x="30.472595"
+           y="44.45557"
+           rx="9.6120167"
+           ry="9.6120167" />
+        <text
+           xml:space="preserve"
+           style="font-size:24px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:none;fill-opacity:0.34385;stroke:#0592ff;stroke-width:2;stroke-dasharray:none;stroke-opacity:1"
+           x="95.762444"
+           y="118.50543"
+           id="text2"><tspan
+             sodipodi:role="line"
+             id="tspan2"
+             x="95.762444"
+             y="118.50543">Customers</tspan></text>
+      </g>
+      <g
+         id="g4"
+         transform="translate(-7.6445454)">
+        <rect
+           style="fill:#515151;fill-opacity:0.34385;stroke:#0592ff;stroke-width:4;stroke-dasharray:none;stroke-opacity:1"
+           id="rect3"
+           width="130.96371"
+           height="130.96371"
+           x="195.47885"
+           y="43.654568"
+           rx="9.6120167"
+           ry="9.6120167" />
+        <text
+           xml:space="preserve"
+           style="font-size:24px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:none;fill-opacity:0.34385;stroke:#0592ff;stroke-width:2;stroke-dasharray:none;stroke-opacity:1"
+           x="261.5007"
+           y="118.13643"
+           id="text3"><tspan
+             sodipodi:role="line"
+             id="tspan3"
+             x="261.5007"
+             y="118.13643">Albums</tspan><tspan
+             sodipodi:role="line"
+             x="261.5007"
+             y="148.13643"
+             id="tspan4" /></text>
+      </g>
+      <g
+         id="g6"
+         transform="translate(-7.6445454,166.96371)">
+        <rect
+           style="fill:#515151;fill-opacity:0.34385;stroke:#0592ff;stroke-width:4;stroke-dasharray:none;stroke-opacity:1"
+           id="rect4"
+           width="130.96371"
+           height="130.96371"
+           x="195.47885"
+           y="43.654568"
+           rx="9.6120167"
+           ry="9.6120167" />
+        <text
+           xml:space="preserve"
+           style="font-size:24px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:none;fill-opacity:0.34385;stroke:#0592ff;stroke-width:2;stroke-dasharray:none;stroke-opacity:1"
+           x="261.5007"
+           y="118.13643"
+           id="text6"><tspan
+             sodipodi:role="line"
+             x="261.5007"
+             y="118.13643"
+             id="tspan10">Genres</tspan><tspan
+             sodipodi:role="line"
+             x="261.5007"
+             y="148.13643"
+             id="tspan6" /></text>
+      </g>
+      <g
+         id="g8"
+         transform="translate(-166.60826,166.96371)">
+        <rect
+           style="fill:#515151;fill-opacity:0.34385;stroke:#0592ff;stroke-width:4;stroke-dasharray:none;stroke-opacity:1"
+           id="rect6"
+           width="130.96371"
+           height="130.96371"
+           x="195.47885"
+           y="43.654568"
+           rx="9.6120167"
+           ry="9.6120167" />
+        <text
+           xml:space="preserve"
+           style="font-size:24px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:none;fill-opacity:0.34385;stroke:#0592ff;stroke-width:2;stroke-dasharray:none;stroke-opacity:1"
+           x="261.5007"
+           y="118.13643"
+           id="text8"><tspan
+             sodipodi:role="line"
+             id="tspan7"
+             x="261.5007"
+             y="118.13643">Artists</tspan><tspan
+             sodipodi:role="line"
+             x="261.5007"
+             y="148.13643"
+             id="tspan9" /><tspan
+             sodipodi:role="line"
+             x="261.5007"
+             y="178.13643"
+             id="tspan8" /></text>
+      </g>
+      <g
+         id="g18"
+         transform="translate(-7.6445454,0.2733692)">
+        <rect
+           style="fill:#515151;fill-opacity:0.34385;stroke:#0592ff;stroke-width:4;stroke-dasharray:none;stroke-opacity:1"
+           id="rect11"
+           width="130.96371"
+           height="130.96371"
+           x="195.47885"
+           y="377.30862"
+           rx="9.6120167"
+           ry="9.6120167" />
+        <text
+           xml:space="preserve"
+           style="font-size:24px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:none;fill-opacity:0.34385;stroke:#0592ff;stroke-width:2;stroke-dasharray:none;stroke-opacity:1"
+           x="261.09268"
+           y="436.51447"
+           id="text12"><tspan
+             sodipodi:role="line"
+             x="261.09268"
+             y="436.51447"
+             id="tspan11">Invoice</tspan><tspan
+             sodipodi:role="line"
+             x="261.09268"
+             y="466.51447"
+             id="tspan17">Items</tspan><tspan
+             sodipodi:role="line"
+             x="261.09268"
+             y="496.51447"
+             id="tspan12" /></text>
+      </g>
+      <g
+         id="g17"
+         transform="translate(-8.0246582e-7,0.2733692)">
+        <rect
+           style="fill:#515151;fill-opacity:0.34385;stroke:#0592ff;stroke-width:4;stroke-dasharray:none;stroke-opacity:1"
+           id="rect12"
+           width="130.96371"
+           height="130.96371"
+           x="28.870592"
+           y="377.30862"
+           rx="9.6120167"
+           ry="9.6120167" />
+        <text
+           xml:space="preserve"
+           style="font-size:24px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:none;fill-opacity:0.34385;stroke:#0592ff;stroke-width:2;stroke-dasharray:none;stroke-opacity:1"
+           x="94.412437"
+           y="451.51447"
+           id="text15"><tspan
+             sodipodi:role="line"
+             x="94.412437"
+             y="451.51447"
+             id="tspan16">Invoices</tspan><tspan
+             sodipodi:role="line"
+             x="94.412437"
+             y="481.51447"
+             id="tspan14" /><tspan
+             sodipodi:role="line"
+             x="94.412437"
+             y="511.51447"
+             id="tspan15" /></text>
+      </g>
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-size:32px;text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:none;fill-opacity:0.34385;stroke:#0592ff;stroke-width:2;stroke-dasharray:none;stroke-opacity:1"
+       x="179.18399"
+       y="58.904915"
+       id="text19"><tspan
+         sodipodi:role="line"
+         id="tspan19"
+         x="179.18399"
+         y="58.904915">Select an entry</tspan></text>
+  </g>
+</svg>
